@@ -14,8 +14,6 @@ http://138.121.15.230:9002/A&E/index.m3u8
 http://190.93.224.42/AYE/index.m3u8
 #EXTINF:-1 tvg-id="AELatinAmerica.us@Brazil",A&E Latin America Brazil (720p)
 http://79.127.238.228:14551
-#EXTINF:-1 tvg-id="AELatinAmerica.us@Brazil",A&E Latin America Brazil (720p)
-http://170.83.16.50/AeE/index.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive1.us@SD",ABC News Live 1 (1080p)
 https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive6.us@SD",ABC News Live 6 (1080p)
@@ -126,6 +124,8 @@ http://45.5.118.231:5001/stream/41/index.m3u8
 https://live.gideo.video/americateve2/master.m3u8
 #EXTINF:-1 tvg-id="AmericanHeroesChannel.us@SD",American Heroes Channel (720p)
 http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
+#EXTINF:-1 tvg-id="AmericanHorrors.us@SD",American Horrors (480p)
+http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
 #EXTINF:-1 tvg-id="AmericanNinjaWarrior.us@SD",American Ninja Warrior (1080p)
 https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
 #EXTINF:-1 tvg-id="AmericanNinjaWarrior.us@SD",American Ninja Warrior (1080p)
@@ -180,6 +180,8 @@ http://85.14.32.26:8800/udp/239.100.10.18:5000
 http://88.212.15.50/live/test_white/playlist.m3u8
 #EXTINF:-1 tvg-id="AXNWhite.us@Poland",AXN White Poland (576p)
 http://185.227.34.179:8080/axn-white/index.m3u8
+#EXTINF:-1 tvg-id="AXNWhite.us@Portugal",AXN White Portugal
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F328698532772b83e8ca83a
 #EXTINF:-1 tvg-id="AXSTV.us@SD",AXS TV (576p)
 https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us@US",BabyFirst (720p)
@@ -262,6 +264,8 @@ https://bloomberg.com/media-manifest/streams/phoenix-us.m3u8
 https://livestream.telvue.com/belmontmedia4/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Boomerang.us@SD",Boomerang (720p)
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+#EXTINF:-1 tvg-id="Boomerang.us@SD",Boomerang (720p) [Geo-blocked]
+http://212.5.144.156:8080/boomerang/index.m3u8
 #EXTINF:-1 tvg-id="BotflixRadioo.us@HD",Botflix Radioo (1080p)
 https://hls.botflix.tv/radioo/index.m3u8
 #EXTINF:-1 tvg-id="BotflixTV.us@HD",Botflix TV (1080p)
@@ -310,6 +314,8 @@ http://45.173.12.70:8000/play/a0fj
 http://158.172.217.18:8000/play/a03a/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthPacific",Cartoon Network Latin America South Pacific (576p)
 http://45.167.1.138:8000/play/a00w
+#EXTINF:-1 tvg-id="CartoonNetwork.us@West",Cartoon Network West (1080p) [Geo-blocked]
+http://212.5.144.156:8080/cartoon/index.m3u8
 #EXTINF:-1 tvg-id="CatholicTV.us@SD",Catholic TV (1080p)
 https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8
 #EXTINF:-1 tvg-id="CBNEspanol.us@SD",CBN Espanol (1080p)
@@ -372,6 +378,8 @@ https://tvsen6.aynaott.com/cnn/index.m3u8
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CNNenEspanol.us@SD",CNN en Espanol (1080p)
 https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8
+#EXTINF:-1 tvg-id="CNN.us@HD",CNN HD (720p) [Geo-blocked]
+http://212.5.144.156:8080/cnn/index.m3u8
 #EXTINF:-1 tvg-id="CNNInternational.us@Europe",CNN International (1080p)
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 #EXTINF:-1 tvg-id="CNNInternational.us@Europe",CNN International (576p)
@@ -380,8 +388,6 @@ https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1
 http://88.212.15.50/live/test_cnn_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="CNNInternational.us@LatinAmerica",CNN International Latin America (1080p)
 http://168.228.44.241:9997/play/a073/index.m3u8
-#EXTINF:-1 tvg-id="CNNInternational.us@NorthAmerica",CNN International North America (1080p)
-https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional",Comedy Central Latin America (1080p)
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 tvg-id="ComercioTV.us@SD",Comercio TV (1080p)
@@ -422,8 +428,8 @@ https://livestream.telvue.com/cvtv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlis
 https://livestream.telvue.com/cvtv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Dateline247.us@SD",Dateline 24/7 (1080p)
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993007/hls/master.m3u8?ads.xumo_channelId=99993007
-#EXTINF:-1 tvg-id="DaystarTVEspanol.us@SD",Daystar TV Espanol (1080p)
-http://167.249.23.102:8000/play/a0ev/index.m3u8
+#EXTINF:-1 tvg-id="Dateline247.us@SD",Dateline 24/7 (1080p)
+https://dz59iptwz5rxs.cloudfront.net/live/master.m3u8
 #EXTINF:-1 tvg-id="DePeliculaUS.us@SD",De Pelicula US (720p)
 http://138.121.15.230:9002/DEPELICULA/index.m3u8
 #EXTINF:-1 tvg-id="DerryTV17.us@SD",DerryTV 17 (720p)
@@ -436,6 +442,8 @@ http://23.237.104.106:8080/USA_DESTINATION_AMERICA/index.m3u8
 http://15.204.246.24:8080/DHEHD/index.m3u8
 #EXTINF:-1 tvg-id="DidgahTV.us@SD",Didgah TV (576p)
 https://media.streambrothers.com:1936/8276/8276/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.us@East",Discovery Channel (1080p) [Geo-blocked]
+http://212.5.144.156:8080/discovery/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us@Panregional",Discovery Channel Latin America (1080p)
 http://45.171.64.30:6060/play/a032/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannelMiddleEastAfrica.us@SD",Discovery Channel Middle East & Africa (720p)
@@ -470,10 +478,8 @@ http://4.30.180.36:8420/disneychannel/index.m3u8?token=test
 http://190.14.10.19:16000/play/a06z/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@North",Disney Jr. Latin America (1080p)
 http://190.14.10.19:16000/play/a02d/index.m3u8
-#EXTINF:-1 tvg-id="DisneyJunior.us@East",Disney Junior (480p)
-https://directv-iptv-player.vercel.app/api/stream?url=http://212.5.144.156:8080/disneyjr/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="DisneyXD.us@East",Disney XD (720p)
-http://89.187.179.148:826/1368/gXwiagaXda/1672
+#EXTINF:-1 tvg-id="DisneyJunior.us@East",Disney Junior (576p) [Geo-blocked]
+http://212.5.144.156/disneyjr/index.m3u8
 #EXTINF:-1 tvg-id="DiyaTV.us@SD",Diya TV (1080p)
 https://stream.diyatvinc.com/diya.m3u8
 #EXTINF:-1 tvg-id="DocumentaryPlus.us@US",Documentary+ (1080p)
@@ -486,10 +492,6 @@ https://wescottcc.piksel.tech/Manifest/UTB-NetworkStream.m3u8
 https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8
 #EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us@SD",DreamWorks Channel Latin America (1080p)
 http://138.121.15.230:9002/DREAMWORKS/index.m3u8
-#EXTINF:-1 tvg-id="DSports.us@Panregional",DSports
-http://45.186.254.75:8000/play/a0en/index.m3u8
-#EXTINF:-1 tvg-id="DSports2.us@Panregional",DSports 2
-http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="DuckHuntingTV.us@SD",Duck Hunting TV (1080p)
 https://main.duckhunting.playout.vju.tv/duckhuntingtv/main.m3u8
 #EXTINF:-1 tvg-id="DungeonTV.us@SD",Dungeon TV (720p)
@@ -504,6 +506,8 @@ http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2506
 #EXTINF:-1 tvg-id="ESNETV.us@SD",ESNE TV (720p)
 http://168.196.127.137:6001/play/a071/index.m3u8
+#EXTINF:-1 tvg-id="ESPN.us@SD",ESPN (720p) [Geo-blocked]
+http://212.5.144.156:8080/espn/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2.us@HD",ESPN 2 HD (720p)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Colombia",ESPN 2 Latin America Colombia (1080p)
@@ -536,14 +540,14 @@ https://d2tv4k5moji5m7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://ftv247iovescdn1.fintech.tv/hls/main.m3u8
 #EXTINF:-1 tvg-id="FlowersTVUSA.us@SD",Flowers TV USA (396p)
 https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/flowers_nim_https/050522/flowers/playlist.m3u8
-#EXTINF:-1 tvg-id="FMHKids.us@SD",FMH Kids (720p)
-http://38.87.224.19:2220/play/a03u/index.m3u8
 #EXTINF:-1 tvg-id="FMHMovies.us@SD",FMH Movies (1080p)
 http://45.186.254.75:8000/play/a07j/index.m3u8
 #EXTINF:-1 tvg-id="FNX.us@SD",FNX (1080p)
 https://fnx.lls.pbs.org/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetwork.us@East",Food Network (720p)
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
+#EXTINF:-1 tvg-id="FoodNetwork.us@East",Food Network (720p) [Geo-blocked]
+http://212.5.144.156:8080/foodnetwork/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Panregional",Food Network Latin America (1080p)
 http://168.196.127.137:6001/play/a09v/index.m3u8
 #EXTINF:-1 tvg-id="FoxBusinessNetwork.us@SD",Fox Business Network (576p)
@@ -584,8 +588,6 @@ http://15.204.246.24:8080/FXHD/index.m3u8
 http://168.196.127.137:6001/play/a05u/index.m3u8
 #EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional",FX Latin America (1080p)
 http://190.93.224.42/FX/index.m3u8
-#EXTINF:-1 tvg-id="Gagsnetwork.us@SD",Gagsnetwork (576p)
-http://s7.merlive.am/gagsnetwork/index.m3u8
 #EXTINF:-1 tvg-id="Galavision.us@EastHD",Galavision East HD (1080p) [Geo-blocked]
 https://streaming-live-fcdn.api.prd.univisionnow.com/galaeast/galaeast.isml/hls/galaeast.m3u8
 #EXTINF:-1 tvg-id="Galavision.us@WestHD",Galavision West HD (1080p) [Geo-blocked]
@@ -624,6 +626,8 @@ https://2-fss-2.streamhoster.com/pl_118/201450-1248872-1/playlist.m3u8
 https://na.linear.zype.com/bf94f9f4-383c-40e0-9d49-279a4f33ab8d/f29b8836-d990-4c8d-b421-192a8f43edc4-zype/manifest.m3u8
 #EXTINF:-1 tvg-id="GreaterLoveTV.us@SD",Greater Love TV (720p)
 https://rpn.bozztv.com/dvrfl04/itv04019/index.m3u8
+#EXTINF:-1 tvg-id="HallmarkMoviesMore.us@SD",Hallmark Movies & More (1080p)
+https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
 #EXTINF:-1 tvg-id="HallmarkMystery.us@East",Hallmark Mystery (720p) [Geo-blocked]
 http://41.205.93.154/HALLMARK/index.m3u8
 #EXTINF:-1 tvg-id="HappyKids.us@SD",HappyKids (576p)
@@ -648,8 +652,6 @@ http://15.204.246.24:8080/HBOPOPHD/index.m3u8
 http://181.78.61.202:8000/play/a02a
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD",HBO Xtreme Latin America (1080p) [Geo-blocked]
 http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
-#EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD",HBO+ Latin America (1080p)
-http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD",HBO+ Latin America (720p) [Geo-blocked]
 http://15.204.246.24:8080/HBOPlusHD/index.m3u8
 #EXTINF:-1 tvg-id="Heartland.us@Eastern",Heartland (720p)
@@ -658,14 +660,14 @@ https://2-fss-2.streamhoster.com/pl_120/201950-2724904-1/playlist.m3u8
 https://freecast-lukentvlive.vgcdn.net/out/v1/ef4c45af299c46aaabc3f8713f92f163/index.m3u8
 #EXTINF:-1 tvg-id="Heartland.us@Eastern",Heartland (720p) [Geo-blocked]
 https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/heartland/index.m3u8
-#EXTINF:-1 tvg-id="HGTVLatinAmerica.us@Panregional",HGTV Latin America (1080p)
-http://38.87.224.19:2220/play/a01p/index.m3u8
 #EXTINF:-1 tvg-id="HGTVLatinAmerica.us@Panregional",HGTV Latin America (720p)
 https://streaming.onnethn.com/HGTV/index.m3u8
 #EXTINF:-1 tvg-id="HighVisionTV.us@SD",High Vision (1080p) [Not 24/7]
 https://streamer1.connectto.com/HIGHVISION_WEB_1205/index.m3u8
 #EXTINF:-1 tvg-id="HisGloryTV.us@SD",His Glory TV (1080p)
 https://customer-6itfaqopbksp5p0q.cloudflarestream.com/3972e89fb79bf6d6dd2a16c75455087a/manifest/video.m3u8
+#EXTINF:-1 tvg-id="History.us@East",History (720p)
+http://212.5.144.156:8080/history/index.m3u8
 #EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional",History 2 Latin America (1080p)
 http://138.121.15.230:9002/HISTORY-2/index.m3u8
 #EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional",History 2 Latin America (1080p)
@@ -684,8 +686,6 @@ http://190.93.224.42/HISTORY/index.m3u8
 http://23.237.104.106:8080/USA_HLN/index.m3u8
 #EXTINF:-1 tvg-id="HMIPROMZNEWS.us@SD",HMI PROMZ NEWS (720p)
 https://video1.getstreamhosting.com:1936/8326/8326/playlist.m3u8
-#EXTINF:-1 tvg-id="HolaTVLatinAmerica.us@SD",Hola! TV Latin America (1080p)
-http://15.204.246.24:8080/HOLATVHD/index.m3u8
 #EXTINF:-1 tvg-id="HolaTVLatinAmerica.us@SD",Hola! TV Latin America (1080p)
 http://168.196.127.137:6001/play/a03q/index.m3u8
 #EXTINF:-1 tvg-id="HollyWire.us@SD",HollyWire (720p)
@@ -708,14 +708,14 @@ https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1uswest/master.m3u8
 http://45.171.64.30:6060/play/a012/index.m3u8
 #EXTINF:-1 tvg-id="HTV.us@SD",HTV (720p)
 https://streaming.onnethn.com/HTV/playlist.m3u8
-#EXTINF:-1 tvg-id="HTV.us@Argentina",HTV Argentina (720p)
-http://45.134.141.161:2200/ARG/HTV/index.m3u8
 #EXTINF:-1 tvg-id="IFC.us@East",IFC (1080p)
 http://23.237.104.106:8080/USA_IFC/index.m3u8
 #EXTINF:-1 tvg-id="ImpactNetwork.us@SD",Impact Network (720p)
 https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8
 #EXTINF:-1 tvg-id="IntheKitchen.us@SD",In the kitchen (720p)
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc4us/master.m3u8
+#EXTINF:-1 tvg-id="InvestigationDiscovery.us@East",Investigation Discovery (1080p) [Geo-blocked]
+http://212.5.144.156:8080/id/index.m3u8
 #EXTINF:-1 tvg-id="IONTV.us@East",ION TV (720p)
 http://23.237.104.106:8080/USA_ION/index.m3u8
 #EXTINF:-1 tvg-id="IranNationalRevolutionTV.us@HD",Iran National Revolution TV
@@ -752,8 +752,6 @@ http://livestream.usatv.com/hls/master-iUSATVLIVENET.m3u8
 https://wggstv16.ddns.net:9953/hls/KMCT1.m3u8
 #EXTINF:-1 tvg-id="Univision.us@KMEXDT",KMEX-DT1 (1080p) [Geo-blocked]
 https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8
-#EXTINF:-1 tvg-id="KNino.us@SD",KNino (1080p)
-https://ats-edge-iqui-1.live.clarovtrcdn.vtrplay.com/kninohdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
 #EXTINF:-1 tvg-id="NBC.us@KNTV",KNTV 11.1
 http://50.229.129.155/0.ts
 #EXTINF:-1 tvg-id="NBC.us@KNTV",KNTV-DT1 (1080p)
@@ -866,6 +864,10 @@ http://38.134.250.110:8000/play/a02m/index.m3u8
 http://181.78.12.119:16123/play/ch55/index.m3u8
 #EXTINF:-1 tvg-id="MinisterioLaVozDeUnRemanenteTV.us@SD",Ministerio La Voz De Un Remanente TV
 https://vs20.live.opencaster.com/remanente_5925b089/index.m3u8
+#EXTINF:-1 tvg-id="MissionTV.us@SD",Mission TV (1080p) [Not 24/7]
+https://6096a9cf11ae5.streamlock.net:1943/live/missiontv/playlist.m3u8
+#EXTINF:-1 tvg-id="MissionTV.us@SD",Mission TV (720p) [Not 24/7]
+http://stream.missiontv.com:1935/live/missiontv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="MNT.us@WOIO",MNT WOIO (720p)
 https://live-streaming-mcdn.api.graylive.quickplay.com/woio-xos1-input-1/woio-xos1-input-1.isml/woio-xos1-input-1-audio_eng=96000-video=388000.m3u8
 #EXTINF:-1 tvg-id="Movies.us@KPVMLD",Movies! KPVM-LD (480p)
@@ -882,8 +884,6 @@ http://23.237.104.106:8080/USA_MTV/index.m3u8
 http://15.204.246.24:8080/MTVHD/index.m3u8
 #EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional",MTV Latin America (1080p)
 https://streaming.onnethn.com/MTV/playlist.m3u8
-#EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional",MTV Latin America
-http://181.78.79.131:8000/play/a0nc
 #EXTINF:-1 tvg-id="MTVLive.us@SD",MTV Live (1080p)
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 #EXTINF:-1 tvg-id="MuslimNetworkTV.us@SD",Muslim Network TV
@@ -898,12 +898,20 @@ https://livestream.telvue.com/natickpegasus1/f7b44cfafd5c52223d5498196c8a2e7b.sd
 https://livestream.telvue.com/natickpegasus3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="NatickPublicAccessChannel.us@SD",Natick Public Access Channel (720p)
 https://livestream.telvue.com/natickpegasus2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.us@East",National Geographic (720p)
+http://212.5.144.156:8080/natgeo/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional",National Geographic Latin America (1080p)
 http://15.204.246.24:8080/NatGeoHD/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional",National Geographic Latin America (1080p)
+http://181.78.12.119:16123/play/ch30
+#EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional",National Geographic Latin America (1080p)
 http://190.93.224.42/NAT-GEO/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional",National Geographic Latin America
+http://181.78.79.131:8000/play/a0pt
 #EXTINF:-1 tvg-id="NBATV.us@SD",NBA TV (720p)
 http://23.237.104.106:8080/USA_NBA/index.m3u8
+#EXTINF:-1 tvg-id="NBATV.us@SD",NBA TV (720p)
+http://rezofoot.tv/NBATV/index.m3u8
 #EXTINF:-1 tvg-id="NBC.us@WMAQTV",NBC 5 Chicago Live News (1080p)
 https://d368vp0qqzvkid.cloudfront.net/11603/88889704/hls/master.m3u8?ads.xumo_channelId=88889704a&ads.xumo_ifaType=&ads.xumo_providerId=3818&ads.xumo_providerName=NBCNCHI
 #EXTINF:-1 tvg-id="NBCLXHome.us@HD",NBC LX Home (1080p)
@@ -920,30 +928,16 @@ https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_cha
 https://video.tegnaone.com/wkyc/live/v1/manifest/f9c1bf9ffd6ac86b6173a7c169ff6e3f4efbd693/WKYC-Production/d39cf8a9-40a6-4cba-85f7-6c9d633843b3/2.m3u8
 #EXTINF:-1 tvg-id="NBCLX.us@SD",NBCLX (1080p)
 https://nbculocallive.akamaized.net/hls/live/2037096/lx/use1.m3u8
-#EXTINF:-1 tvg-id="News12PlusConnecticut.us@HD",News12+ Connecticut (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_CT_A1/index_new.m3u8
-#EXTINF:-1 tvg-id="News12PlusHudsonValley.us@HD",News12+ Hudson Valley (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8
 #EXTINF:-1 tvg-id="News12PlusLongIsland.us@HD",News12+ Long Island (1080p) [Geo-blocked]
 https://mdc4.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8
-#EXTINF:-1 tvg-id="News12PlusLongIsland.us@HD",News12+ Long Island (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_LI_A1/index_new.m3u8
-#EXTINF:-1 tvg-id="News12PlusNewJersey.us@HD",News12+ New Jersey (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8
-#EXTINF:-1 tvg-id="News12PlusNewYork.us@HD",News12+ New York (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8
 #EXTINF:-1 tvg-id="News12Bronx.us@SD",News12 Bronx (1080p) [Geo-blocked]
 https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12XH_A1/index_new.m3u8?omap=https
 #EXTINF:-1 tvg-id="News12Brooklyn.us@SD",News12 Brooklyn (720p) [Geo-blocked]
 https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12KH_A1/index_new.m3u8?omap=https
-#EXTINF:-1 tvg-id="News12Conneticut.us@SD",News12 Conneticut (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12CH_FFLD_MILF_A1/index_new.m3u8?omap=https
 #EXTINF:-1 tvg-id="News12HudsonValley.us@SD",News12 Hudson Valley (1080p) [Geo-blocked]
 https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12HH_A1/index_new.m3u8?omap=https
 #EXTINF:-1 tvg-id="News12LongIsland.us@SD",News12 Long Island (1080p) [Geo-blocked]
 https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8?omap=https
-#EXTINF:-1 tvg-id="News12NewJersey.us@SD",News12 New Jersey (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12JH_CENT_A1/index_new.m3u8?omap=https
 #EXTINF:-1 tvg-id="News12Westchester.us@SD",News12 Westchester (1080p) [Geo-blocked]
 https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12WH_A1/index_new.m3u8?omap=https
 #EXTINF:-1 tvg-id="Newsmax2.us@SD",Newsmax 2 (720p)
@@ -956,6 +950,8 @@ https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
 https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8
 #EXTINF:-1 tvg-id="NFLNetwork.us@SD",NFL Network (576p)
 https://tvsen6.aynaott.com/nfl/index.m3u8
+#EXTINF:-1 tvg-id="NickJr.us@East",Nick Jr. (720p)
+http://212.5.144.156:8080/nickjr/index.m3u8
 #EXTINF:-1 tvg-id="NickJrLatinAmerica.us@Panregional",Nick Jr. Latin America (1080p)
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 #EXTINF:-1 tvg-id="NickelodeonLatinAmerica.us@Panregional",Nickelodeon Latin America (1080p)
@@ -1030,12 +1026,6 @@ https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8
 https://g5nl6xx5lpq6-hls-live.5centscdn.com/live1234/2621b29e501b445fabf227b086123b70.sdp/mono.m3u8
 #EXTINF:-1 tvg-id="PayameArameshTV.us@SD",Payame Aramesh TV (720p)
 https://hls.keshishhamid.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="PayvandTV.us@SD",Payvand TV (720p)
-https://tgn.bozztv.com/cus01/ucur1/Payvand/index.m3u8
-#EXTINF:-1 tvg-id="PayvandTV.us@SD",Payvand TV (720p) [Not 24/7]
-https://bozztv.com/cus01/ucur1/Payvand/index.m3u8
-#EXTINF:-1 tvg-id="PBCTapeshTV.us@SD",PBC Tapesh TV (720p)
-https://iptv.tapesh.tv/tapesh/playlist.m3u8
 #EXTINF:-1 tvg-id="PBSKids.us@SD",PBS Kids (720p)
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
 #EXTINF:-1 tvg-id="PBSKidsHawaii.us@SD",PBS Kids Hawaii (720p)
@@ -1052,6 +1042,8 @@ https://toy.vcdn.fyi/placid/index.m3u8
 https://dfoiz3dv1euv7.cloudfront.net/ptnlive-s3/live1.m3u8
 #EXTINF:-1 tvg-id="PositivTV.us@SD",Positiv TV (1080p)
 https://livecdn.use1-0004.jwplive.com/live/sites/fGLyccP5/media/FoWynVnP/live.isml/.m3u8
+#EXTINF:-1 tvg-id="PositivTV.us@SD",Positiv TV (636p)
+http://trn03.bozztv.com/gin-positiv/index.m3u8
 #EXTINF:-1 tvg-id="PottaDivineTVUSA.us@SD",Potta-Divine TV USA (480p)
 https://playout7multirtmp.tulix.tv/live21/Stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="QTV.in@SD",Q TV (576p)
@@ -1134,8 +1126,6 @@ https://stream6.scientology.org/master.m3u8
 https://stream-losangeles.scientology.org/master.m3u8
 #EXTINF:-1 tvg-id="ScientologyNetwork.us@WFTTTV",Scientology Network WFTT-TV (1080p)
 https://stream-tampa.scientology.org/master.m3u8
-#EXTINF:-1 tvg-id="ScreenDreams.us@SD",Screen Dreams (720p)
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2240
 #EXTINF:-1 tvg-id="ScrippsNews.us@SD",Scripps News (1080p)
 https://aka-live1050.delivery.roku.com/a48b72c9-5755-4ede-9dac-9e51e4ca5cc8/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-id="SECNetwork.us@SD",SEC Network (1080p)
@@ -1166,6 +1156,8 @@ https://d4whmvwm0rdvi.cloudfront.net/10007/99993017/hls/master.m3u8?ads.xumo_cha
 https://xumo-xumoent-vc-103-d3uqt.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="SonicTV.us@SD",Sonic TV (720p)
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260
+#EXTINF:-1 tvg-id="SonicTV.us@SD",Sonic TV (720p)
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16764
 #EXTINF:-1 tvg-id="SonyChannelAndes.us@SD",Sony Channel Andes (1080p)
 http://15.204.246.24:8080/SonyHD/index.m3u8
 #EXTINF:-1 tvg-id="SonyChannelAndes.us@SD",Sony Channel Andes (1080p)
@@ -1214,6 +1206,8 @@ https://bozztv.com/uni10rtmp/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8
 https://rpn.bozztv.com/ssstv/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SYFY.us@East",SYFY (720p)
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
+#EXTINF:-1 tvg-id="TBN.us@East",TBN (720p)
+http://212.5.144.156:8080/tbn/index.m3u8
 #EXTINF:-1 tvg-id="TBNArmenia.us@SD",TBN Armenia (1080p)
 https://164475.gvideo.io/mpegts/164475_650646/master_mpegts.m3u8
 #EXTINF:-1 tvg-id="TBNPacific.us@SD",TBN Pacific
@@ -1230,8 +1224,6 @@ https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 http://45.171.64.30:6060/play/a014/index.m3u8
 #EXTINF:-1 tvg-id="TCM.us@West",TCM West (720p) [Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 tvg-id="TCT.us@SD",TCT (1080p)
-https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8
 #EXTINF:-1 tvg-id="TCT.us@SD",TCT (1080p)
 https://d16yptpbiuldtt.cloudfront.net/0b4ebb8be00f40ee83c024f661a85dcd/index.m3u8
 #EXTINF:-1 tvg-id="TeleBoston.us@SD",Tele Boston (480p)
@@ -1278,6 +1270,8 @@ http://103.175.73.12:8080/live/25/25_0.m3u8
 https://tscstreaming-lh.akamaihd.net/i/TSCLiveStreaming_1@91031/master.m3u8
 #EXTINF:-1 tvg-id="TheWalkTV.us@SD",The Walk TV
 https://wggstv16.ddns.net:9953/hls/walk1.m3u8
+#EXTINF:-1 tvg-id="TheWeatherChannel.us@SD",The Weather Channel (1080p)
+https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8
 #EXTINF:-1 tvg-id="TheWordNetwork.us@SD",The Word Network (1080p)
 https://clouditize.piksel.tech/hls/live/2043070/ClouditizeStream1/playlist.m3u8
 #EXTINF:-1 tvg-id="theDoveTV.us@SD",theDove TV (720p)
@@ -1299,19 +1293,17 @@ https://fuel-streaming-prod01.fuelmedia.io/v1/sem/b29d27bb-88af-42d1-937a-5bdf76
 #EXTINF:-1 tvg-id="TMTV.us@SD",TM TV (720p)
 https://hls.tmtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TNT.us@East",TNT (720p) [Geo-blocked]
+http://212.5.144.156/tnt/index.m3u8
+#EXTINF:-1 tvg-id="TNT.us@East",TNT (720p) [Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us@Center",TNT Latin America (1080p)
 http://45.171.64.30:6060/play/a03i/index.m3u8
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us@Argentina",TNT Latin America Argentina (1080p)
-http://45.134.141.161:2200/ARG/TNT/index.m3u8
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us@Brazil",TNT Latin America Brazil (720p) [Geo-blocked]
 http://15.204.246.24:8080/TNTHD/index.m3u8
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us@Colombia",TNT Latin America Colombia (1080p)
 http://181.78.211.244:8005/play/a09g/index.m3u8
 #EXTINF:-1 tvg-id="TNTNovelas.us@Panregional",TNT Novelas (1080p)
 http://190.93.224.42/TNT-NOVELAS/index.m3u8
-#EXTINF:-1 tvg-id="TNTNovelas.us@ColombiaHD",TNT Novelas ColombiaHD (1080p)
-http://181.78.79.131:8000/play/a0na
 #EXTINF:-1 tvg-id="TNT.us@West",TNT West (720p) [Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-id="ToonGoggles.us@SD",Toon Goggles (720p)
@@ -1328,8 +1320,6 @@ http://api.toonamiaftermath.com:3000/pst/playlist.m3u8
 https://streaming.onnethn.com/TOONCAST/playlist.m3u8
 #EXTINF:-1 tvg-id="Tooncast.us@Panregional",Tooncast (480p)
 http://181.224.255.210:8001/play/a0ou/index.m3u8?hls
-#EXTINF:-1 tvg-id="Tooncast.us@Argentina",Tooncast Argentina (720p)
-http://45.134.141.161:2200/ARG/Tooncast/index.m3u8
 #EXTINF:-1 tvg-id="Tooncast.us@Brazil",Tooncast Brazil (720p)
 http://170.83.16.50/TOONCAST/index.m3u8
 #EXTINF:-1 tvg-id="Tooncast.us@SouthAmerica",Tooncast SouthAmerica (480p)
@@ -1370,8 +1360,6 @@ https://rpn.bozztv.com/gusa/gusa-tvsfrontier/index.m3u8
 https://rpn.bozztv.com/gusa/gusa-hitops/index.m3u8
 #EXTINF:-1 tvg-id="TVSHollywoodHistory.us@SD",TVS Hollywood History (582p)
 https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
-#EXTINF:-1 tvg-id="TVSMainstreet.us@SD",TVS Mainstreet (360p) [Not 24/7]
-https://rpn.bozztv.com/gusa/gusa-tvsmainst/index.m3u8
 #EXTINF:-1 tvg-id="TVSMusicNetwork.us@SD",TVS Music Network (720p)
 https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8
 #EXTINF:-1 tvg-id="TVSNostalgia.us@SD",TVS Nostalgia (472p)
@@ -1408,14 +1396,10 @@ https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
 https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
 #EXTINF:-1 tvg-id="TVSAGovernmentChannel.us@SD",TVSA Government Channel (720p)
 https://edge-f.swagit.com/live/sanantoniotx/live-1-a/playlist.m3u8
-#EXTINF:-1 tvg-id="TVSAPublicChannel.us@SD",TVSA Public Channel (720p)
-https://edge-f.swagit.com/live/sanantoniotx/live-2-a/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSConsumerDirect.us@SD",TVSConsumerDirect (720p)
 https://rpn.bozztv.com/gusa/gusa-ConsumerDirect/index.m3u8
 #EXTINF:-1 tvg-id="UNWebTV.us@SD",UN Web TV (540p)
 https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
-#EXTINF:-1 tvg-id="Unbeaten.us@SD",Unbeaten (1080p) [Geo-blocked]
-https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/UnbeatenSports-v2/playlist.m3u8
 #EXTINF:-1 tvg-id="UniMas.us@Mountain",UniMas Mountain (1080p)
 http://168.228.44.241:9997/play/a09e/index.m3u8
 #EXTINF:-1 tvg-id="UniversalCinema.us@SD",Universal Cinema (1080p)
@@ -1468,8 +1452,8 @@ http://181.78.197.59:8000/play/a07s/index.m3u8
 http://38.134.250.110:8000/play/a029/index.m3u8
 #EXTINF:-1 tvg-id="WATCDT571.us@HD",WATC TV57 (1080p)
 https://tgn2.bozztv.com/watc57/watc57-1/watc57-1/index.m3u8
-#EXTINF:-1 tvg-id="WatchitKID.us@SD",Watch it KID! (720p)
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245
+#EXTINF:-1 tvg-id="WatchitScream.us@SD",Watch it Scream! (720p)
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246
 #EXTINF:-1 tvg-id="NBC.us@WBTSCD",WBTS-CD1 (1080p)
 https://d368vp0qqzvkid.cloudfront.net/11603/88889713/hls/master.m3u8?ads.xumo_channelId=88889713a&ads.xumo_ifaType=&ads.xumo_providerId=3820&ads.xumo_providerName=NBCNBOS
 #EXTINF:-1 tvg-id="WeTV.us@East",We TV (1080p)
@@ -1554,20 +1538,18 @@ https://fl1002.bozztv.com/gf-zarintv/index.m3u8
 https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
 #EXTINF:-1 tvg-id="SportsFirstTV.us@SD",Sports First TV (1080p)
 https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
-#EXTINF:-1 tvg-id="ESPNLatinAmerica.us@South",ESPN Latin America (1080p)
-https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8
-#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@South",ESPN 3 Latin America (1080p)
-https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8
-#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us@South",ESPN 4 Latin America (1080p)
-https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
-#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South",ESPN 5 Latin America (1080p)
-https://360tv-live1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8
-#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@SD",ESPN 6 Latin America (1080p)
-https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8
-#EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@SD",ESPN 7 Latin America (1080p)
-https://360tv-live1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
 #EXTINF:-1 tvg-id="WOXTV.us@SD",WOX TV (1080p)
 https://www.woxtv.net/senal/woxtv.m3u8
+#EXTINF:-1 tvg-id="ToonTime.us@SD",Toon Time (576p)
+https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive3.us@SD",ABC News Live 3 (1080p)
+https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive4.us@SD",ABC News Live 4 (1080p)
+https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive5.us@SD",ABC News Live 5 (1080p)
+https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8
+#EXTINF:-1 tvg-id="RAVEspanol.us@SD",RAV Espanol (720p)
+https://stream.weathernationtv.com/RAVESPFreeCast_kejgeuue3876UZE/RAVESPFreeCast.m3u8
 
 #EXTINF:-1 tvg-id="Buzzr.us@SD",Buzzr (1080p)
 https://buzzrota-ono.amagi.tv/playlist.m3u8
@@ -1670,12 +1652,16 @@ https://dbbg0ax8bgo7d.cloudfront.net/playlist.m3u8
 https://d1ik2p49apxqjf.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="",Ax Men (720p)
 https://d3kx0b11i5yg0n.cloudfront.net/v1/aenetworks_axmen_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="",Baby Einstein (720p)
+https://ds25p79iq4576.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="BabySharkTV.us@SD",BABY SHARK TV (1080p)
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=US17000208H&channel_id=newid_346&tp=samsung_tvplus
 #EXTINF:-1 tvg-id="Backstage.us@SD",Backstage (1080p)
 https://d2ah48mnofquik.cloudfront.net/Backstage.m3u8
 #EXTINF:-1 tvg-id="",Barbie and Friends (1080p)
 https://d1xqdnwy1bo05f.cloudfront.net/barb.m3u8
+#EXTINF:-1 tvg-id="",batteryPOP (720p)
+https://d24c0gmuazjo9x.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="Baywatch.us@US",Baywatch (720p) [Geo-blocked]
 https://pb-mubj6htj155c6.akamaized.net/Baywatch_SONO5.m3u8
 #EXTINF:-1 tvg-id="",BBC Comedy (720p)
@@ -2148,8 +2134,6 @@ https://d2uvezlpjwbhrx.cloudfront.net/playlist.m3u8
 https://pb-mn2nw2xfj5wcy.akamaized.net/Shades_of_Black.m3u8
 #EXTINF:-1 tvg-id="ShoutFactoryTV.us@SD",Shout! TV (1080p)
 https://d1s1wrpgemt9re.cloudfront.net/Shout_TV.m3u8
-#EXTINF:-1 tvg-id="",Slugterra (720p)
-https://d19m5s4kmtxvps.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="",SLVR (1080p)
 https://dnwqx9ivbd7ay.cloudfront.net/bbb/samshow/samshow.m3u8
 #EXTINF:-1 tvg-id="",Smosh (1080p)
@@ -2643,8 +2627,6 @@ https://amg00658-amg00658c99-vizio-us-7344.playouts.now.amagi.tv/playlist.m3u8
 https://oneamericanews-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="OnPatrolLive.us@HD",On Patrol Live (1080p)
 https://linear-1287.frequency.stream/mt/vizio/1287/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="Overtime.us@SD",Overtime (1080p)
-https://25f6ebf6.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fT3ZlcnRpbWVfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="Pac12Insider.us@SD",Pac 12 Insider (720p)
 https://pac12-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="",Pam Grier's Soul Flix (1080p)
@@ -2960,50 +2942,6 @@ https://a-cdn.klowdtv.com/live3/wildtv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="Wired2FishTV.us@SD",Wired2Fish (720p) [Geo-blocked]
 https://wire2fish-klowdtv.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ABC.us@KEROTV",23 ABC Bakersfield CA (KERO) (720p)
-https://content.uplynk.com/channel/ff809e6d9ec34109abfb333f0d4444b5.m3u8
-#EXTINF:-1 tvg-id="ABC.us@KMGHTV",ABC 7 Denver CO (KMGH) (720p)
-https://content.uplynk.com/channel/64ca339f04964a5e961c3207a7771bf1.m3u8
-#EXTINF:-1 tvg-id="",ABC 13 Las Vegas NV (KTNV) (720p)
-https://content.uplynk.com/channel/39919d3f7a074eefa8bf579214e952f9.m3u8
-#EXTINF:-1 tvg-id="KNXVTV611.us@HD",ABC 15 Phoenix AZ (KNXV-TV) (720p)
-https://content.uplynk.com/channel/9deaf22aaa33461f9cac22e030ed00ec.m3u8
-#EXTINF:-1 tvg-id="ABC.us@KXXV",ABC 25 News Central Texas (720p)
-https://content.uplynk.com/channel/9d4e02c9c3544c269d32e6b316792c8f.m3u8
-#EXTINF:-1 tvg-id="ABC.us@WTXLTV",ABC Tallahassee (720p) [Not 24/7]
-https://content.uplynk.com/channel/c66d1d2d9e2c46cea1cf22a33f6ca488.m3u8
-#EXTINF:-1 tvg-id="AmericasVoice.us@SD",America's Voice (720p)
-https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8
-#EXTINF:-1 tvg-id="CBS.us@KMTVTV",CBS 3 Omaha NE (KMTV-TV) (720p)
-https://content.uplynk.com/channel/328d1434fb51476cb6567c74d5b2cc70.m3u8
-#EXTINF:-1 tvg-id="CourtTV.us@SD",Court TV (720p)
-https://content.uplynk.com/channel/6c0bd0f94b1d4526a98676e9699a10ef.m3u8
-#EXTINF:-1 tvg-id="NBC.us@KRISTV",KRIS-DT1 (1080p)
-https://content.uplynk.com/channel/e72660594b7a4182982af1690609683d.m3u8
-#EXTINF:-1 tvg-id="NBC.us@KRISTV",KRIS-DT1 (720p)
-https://content.uplynk.com/channel/f805c6ab7ddf4e2489ae648bb28fb133.m3u8
-#EXTINF:-1 tvg-id="NBC.us@KSBY",KSBY News San Louis Obispo CA (720p)
-https://content.uplynk.com/channel/5545aa8a7e5a480d85fd1cff8d0cf610.m3u8
-#EXTINF:-1 tvg-id="NBC.us@KSHBTV",KSHB 41 (Kansas City MO) (720p)
-https://content.uplynk.com/channel/50d0fa1b042945a3a4f550f9b8412c83.m3u8
-#EXTINF:-1 tvg-id="CBS.us@KZTV",KZTV-DT1 (720p)
-https://content.uplynk.com/channel/d1f868588ae5476dadaeff450170a183.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WGBATV",NBC 26 Green Bay WI (WGBA-DT1) (720p)
-https://content.uplynk.com/channel/1fbfb28ae5044f619f75ae0adb011989.m3u8
-#EXTINF:-1 tvg-id="SchwabNetwork.us@SD",Schwab Network (1080p)
-https://content.uplynk.com/channel/f9aafa1f132e40af9b9e7238bc18d128.m3u8
-#EXTINF:-1 tvg-id="ScrippsNews.us@SD",Scripps News (720p)
-https://content.uplynk.com/channel/4bb4901b934c4e029fd4c1abfc766c37.m3u8
-#EXTINF:-1 tvg-id="TelemundoCorpusChristi.us@SD",Telemundo Corpus Christi (720p)
-https://content.uplynk.com/channel/b6a96ed39d694ae1b738faa98cf7dd3f.m3u8
-#EXTINF:-1 tvg-id="TopStoriesbyNewsy.us@SD",Top Stories by Newsy (720p)
-https://content.uplynk.com/channel/33c48f602cfd4474b957eb4ad999caf8.m3u8
-#EXTINF:-1 tvg-id="Fox.us@WFTXTV",WFTX News Fort Myers FL (720p)
-https://content.uplynk.com/channel/8975f81e6efd4e609873c3e8e25c7756.m3u8
-#EXTINF:-1 tvg-id="Outlaw.us@WGGSTV",WGGS-DT2 (720p)
-https://content.uplynk.com/channel/1f93c13275024afb9e0ead299624073d.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WPTVTV",WPTV News West Palm Beach FL (720p)
-https://content.uplynk.com/channel/b02350ef854c4eef8358eead1f59a5cc.m3u8
 
 #EXTINF:-1 tvg-name="BBC Food" tvg-logo="https://i.imgur.com/N3xiz4m.png" tvg-id="BBCFood.us" tvg-chno="1" tvg-country="US" group-title="USA",BBC Food
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5fb5844bf5514d0007945bda/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
@@ -3083,18 +3021,22 @@ http://92.114.85.87:8007/play/a009
 http://45.132.87.69:8080/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkWesternEurope.uk@Portugal",Cartoon Network Western Europe Portugal (1080p)
 https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2672740913728a31b548ec
+#EXTINF:-1 tvg-id="CartoonNetworkWesternEurope.uk@Portugal",Cartoon Network Western Europe Portugal (576p)
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F327818589842dbaee1327c
+#EXTINF:-1 tvg-id="CartoonNetworkWesternEurope.uk@Portugal",Cartoon Network Western Europe Portugal
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2672740913728a31b548ec
 #EXTINF:-1 tvg-id="CartoonitoCEE.uk@Bulgary",Cartoonito CEE Bulgary
 http://213.91.179.28:8000/play/a0c7
 #EXTINF:-1 tvg-id="CartoonitoCEE.uk@Poland",Cartoonito CEE Poland (1080p)
 http://92.114.85.87:8007/play/a008
+#EXTINF:-1 tvg-id="CBeebiesAsia.uk@Vietnam",CBeebies Asia Vietnam (720p)
+http://antm.dynu.net:14285/rtp/232.84.3.200:11122
 #EXTINF:-1 tvg-id="Channel4.uk@UK",Channel 4 (576p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="CNBCEurope.uk@SD",CNBC Europe (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnbc_europe/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="CNBCUK.uk@SD",CNBC UK (1080p) [Geo-blocked]
 https://amg01079-nbcuuk-amg01079c2-lg-gb-2030.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="DAZNF1.uk@Spain",DAZN F1 (1080p)
-http://45.134.141.161:2200/ARG/Formula_1_HD/index.m3u8
 #EXTINF:-1 tvg-id="DeenTV.uk@SD",Deen TV (576p)
 https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8
 #EXTINF:-1 tvg-id="DerTV.uk@SD",Der TV
@@ -3107,6 +3049,8 @@ https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="Eurochannel.uk@SD",Eurochannel
 http://45.186.240.164:9000/stream/54/index.m3u8
+#EXTINF:-1 tvg-id="FaithUK.uk@SD",Faith UK (1080p)
+https://faithnow-hls.secdn.net/faithnow-c-channel/play/FaithUK.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="FaithWorldTV.uk@SD",Faith World TV (1080p)
 https://faithworldtv.abs.tv/1826926230/index.m3u8
 #EXTINF:-1 tvg-id="FIFAPlus.uk@English",FIFA+ (720p)
@@ -3145,8 +3089,6 @@ https://cdn.pishow.tv/ott/live/1391/master.m3u8
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8
 #EXTINF:-1 tvg-id="GODTVAsia.uk@SD",GOD TV Asia (576p)
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
-#EXTINF:-1 tvg-id="HalaLondon.uk@SD",Hala London (1080p)
-https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
 #EXTINF:-1 tvg-id="HellenicTV.uk@SD",Hellenic TV (720p) [Not 24/7]
 https://l5.cloudskep.com/hellenictv/htv/playlist.m3u8
 #EXTINF:-1 tvg-id="HobbyMaker.uk@SD",Hobby Maker (720p)
@@ -3171,10 +3113,10 @@ https://live.playstop.me/1816184091/index.m3u8
 https://live.playstop.me/LS-63503-4/index.m3u8
 #EXTINF:-1 tvg-id="IraneFardaTV.uk@SD",IraneFarda TV
 https://iranefardalive.com/stream/live.m3u8
+#EXTINF:-1 tvg-id="JimJamEurope.uk@SD",JimJam Europe (720p)
+http://212.5.144.156:8080/jimjam/index.m3u8
 #EXTINF:-1 tvg-id="KanshiTV.uk@SD",Kanshi TV (720p) [Not 24/7]
 https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8
-#EXTINF:-1 tvg-id="LatestTV.uk@SD",Latest TV (480p)
-https://5a0e89631aa14.streamlock.net/live/LatestTelevision/playlist.m3u8
 #EXTINF:-1 tvg-id="MagnavisionTV.uk@SD",Magnavision TV (720p)
 https://manatv.akamaized.net/120723/smil:magnavision.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MasterChefsAcademyTV.uk@HD",Master Chefs Academy TV (720p)
@@ -3201,6 +3143,8 @@ https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGc
 https://sscsott.com/srt/noortvuk/index.m3u8
 #EXTINF:-1 tvg-id="Now80s.uk@SD",Now 80s (720p)
 https://lightning-now80s-samsungnz.amagi.tv/playlist720p.m3u8
+#EXTINF:-1 tvg-id="PanjabTV.uk@SD",Panjab TV (576p)
+https://panjabtv.akamaized.net/panjabtv/panjabtvhlsout/playlist.m3u8
 #EXTINF:-1 tvg-id="PBSAmerica.uk@SD",PBS America (576p)
 http://185.19.191.2:8090/PBS/index.m3u8
 #EXTINF:-1 tvg-id="QVC.uk@SD",QVC UK (540p)
@@ -3255,6 +3199,8 @@ https://abr.de1se01.v2beat.live/playlist.m3u8
 http://92.114.85.87:8001/play/a00x/index.m3u8
 #EXTINF:-1 tvg-id="ViasatEpicDrama.uk@Ukraine",Viasat Epic Drama Ukraine (576p)
 http://195.189.60.253/118/index.m3u8
+#EXTINF:-1 tvg-id="GarshomTV.uk@SD",Garshom TV (360p) [Not 24/7]
+https://j78dp856lq5r-hls-live.5centscdn.com/garshom/a3c0896531ed91d3470e8328ceeea5c9.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="",Ax Men (720p)
 https://36dc2f37.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX0F4TWVuX0hMUw/playlist.m3u8
@@ -3439,8 +3385,6 @@ https://amg26277-amg26277c11-samsung-gb-11286.playouts.now.amagi.tv/playlist.m3u
 https://d1nn4ic5ci0eid.cloudfront.net/MasterchefUKPoweredbyBanijay_GB.m3u8
 #EXTINF:-1 tvg-id="",Mayday Air Disaster (1080p)
 https://d1vx4007e1im6x.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="",Medical Detectives (720p)
-https://d1si3n1st4nkgb.cloudfront.net/10502/88896051/hls/master.m3u8?ads.xumo_channelId=88896051
 #EXTINF:-1 tvg-id="",Modern Marvels (720p)
 https://e5fd8762.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9Nb2Rlcm5NYXJ2ZWxzX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="MostHaunted.uk@UK",Most Haunted (1080p)
@@ -3550,8 +3494,6 @@ https://536ec699.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 https://lo3.gemporia.com/abrjewellerymaker/smil:livestreamFullHD.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="BBC News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/BBC_News_2022_%28Alt%29.svg/500px-BBC_News_2022_%28Alt%29.svg.png" tvg-id="BBCNews.uk" tvg-chno="231" tvg-country="GB" group-title="UK",BBC News
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
-#EXTINF:-1 tvg-name="TalkTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/83/TalkTV_logo.png" tvg-id="TalkTV.uk" tvg-chno="237" tvg-country="GB" group-title="UK",TalkTV
-https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-name="Arirang World" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/67cfa9368d2d135744732a3aed3baecb3fadcf13/countries/international/arirang-int.png" tvg-id="ArirangWorld.kr" tvg-chno="214" tvg-country="GB" group-title="UK",Arirang World
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
 #EXTINF:-1 tvg-name="TRT World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/500px-TRT_World.svg.png" tvg-id="TRTWorld.tr" tvg-chno="215" tvg-country="GB" group-title="UK",TRT World
@@ -3566,8 +3508,6 @@ https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
 https://lsn.lv/bbcradio.m3u8?station=bbc_radio_one&bitrate=320000
 #EXTINF:-1 tvg-name="BBC Radio 2" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd2-epg.png" tvg-id="BBCRadio2.uk" tvg-chno="2" tvg-country="GB" group-title="UK",BBC Radio 2
 https://lsn.lv/bbcradio.m3u8?station=bbc_radio_two&bitrate=320000
-#EXTINF:-1 tvg-name="BBC Radio 3" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd3-epg.png" tvg-id="BBCRadio3.uk" tvg-chno="3" tvg-country="GB" group-title="UK",BBC Radio 3
-https://lsn.lv/bbcradio.m3u8?station=bbc_radio_three&bitrate=320000
 #EXTINF:-1 tvg-name="BBC Radio 4" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd4-epg.png" tvg-id="BBCRadio4FM.uk" tvg-chno="4" tvg-country="GB" group-title="UK",BBC Radio 4
 https://lsn.lv/bbcradio.m3u8?station=bbc_radio_fourfm&bitrate=320000
 #EXTINF:-1 tvg-name="BBC Radio 5 Live" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd5l-epg.png" tvg-id="BBCRadio5Live.uk" tvg-chno="5" tvg-country="GB" group-title="UK",BBC Radio 5 Live
@@ -3733,34 +3673,26 @@ https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
 https://5bf8041cb3fed.streamlock.net/AlcanceTV/AlcanceTV/playlist.m3u8
 #EXTINF:-1 tvg-id="AMXNoticias.mx@SD",AMX Noticias (720p) [Not 24/7]
 https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8
+#EXTINF:-1 tvg-id="AntenaTV.mx@SD",Antena TV (1080p)
+https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
 #EXTINF:-1 tvg-id="Azteca7.mx@SD",Azteca 7 (1080p)
 http://187.245.231.226:8000/play/a0uz/index.m3u8
 #EXTINF:-1 tvg-id="AztecaDeportesNetwork.mx@SD",Azteca Deportes Network (720p)
 https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-49188a788980/playlist.m3u8
 #EXTINF:-1 tvg-id="AztecaInternacional.mx@SD",Azteca Internacional (1080p)
-http://167.249.23.102:8000/play/a0a3/index.m3u8
-#EXTINF:-1 tvg-id="AztecaInternacional.mx@SD",Azteca Internacional (1080p)
 https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 #EXTINF:-1 tvg-id="AztecaUno.mx@Plus1",Azteca Uno +1 (720p)
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
-#EXTINF:-1 tvg-id="B15Fresnillo.mx@SD",B15 Fresnillo (1080p)
-https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8
-#EXTINF:-1 tvg-id="B15Zacatecas.mx@SD",B15 Zacatecas (1080p)
-https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8
 #EXTINF:-1 tvg-id="Bandamax.mx@SD",Bandamax (1080p)
 http://181.78.106.127:5000/play/ca064/index.m3u8
 #EXTINF:-1 tvg-id="Bandamax.mx@SD",Bandamax (1080p)
 https://streaming.onnethn.com/Bandamax/index.m3u8
-#EXTINF:-1 tvg-id="CaliforniaMediosTV.mx@SD",California Medios TV (720p)
-https://s5.mexside.net:1936/medios/medios/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal5TVCozumel.mx@SD",Canal 5 TV Cozumel (1080p)
 https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
 #EXTINF:-1 tvg-id="Canal5.mx@XETTDT",Canal 5 XET-TDT (1080p)
 http://45.5.118.152:8000/play/a03i/index.m3u8
 #EXTINF:-1 tvg-id="XHTTGTDT.mx@SD",Canal 10 Chiapas (720p)
 https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal10Durango.mx@SD",Canal 10 Durango (1080p)
-https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8
 #EXTINF:-1 tvg-id="ILCECanal15SummaSaberes.mx@SD",Canal 15 ILCE Summa Sabres (720p)
 https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal22Nacional.mx@SD",Canal 22 Nacional (720p) [Geo-blocked]
@@ -3783,16 +3715,10 @@ https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 https://60417ddeaf0d9.streamlock.net/srtc/smil:srtc.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CBTVMichoacan.mx@SD",CB TV Michoacan (720p)
 https://5ca3e84a76d30.streamlock.net/cbtv/videoc3b3t3v3/playlist.m3u8
-#EXTINF:-1 tvg-id="CineLatino.mx@SD",CineLatino (720p)
-http://168.196.127.137:6001/play/a08o/index.m3u8
 #EXTINF:-1 tvg-id="CineLatino.mx@SD",CineLatino (576p)
 http://200.115.96.61:9090/play/a0i5/index.m3u8
 #EXTINF:-1 tvg-id="ClaroCinema.mx@SD",Claro Cinema (1080p)
-http://45.171.64.30:6060/play/a039/index.m3u8
-#EXTINF:-1 tvg-id="ClaroCinema.mx@SD",Claro Cinema (1080p)
 http://158.172.217.18:8000/play/a00d/index.m3u8
-#EXTINF:-1 tvg-id="ClaroSports.mx@SD",Claro Sports (1080p)
-http://45.171.64.30:6060/play/a00w/index.m3u8
 #EXTINF:-1 tvg-id="ClaroSports.mx@SD",Claro Sports (1080p)
 http://168.196.127.137:6001/play/a08r/index.m3u8
 #EXTINF:-1 tvg-id="ConectaTV.mx@SD",Conecta TV (720p)
@@ -3800,15 +3726,13 @@ https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
 #EXTINF:-1 tvg-id="CreaLaTV.mx@SD",CreaLaTV (1080p)
 https://stream.crealatv.com/live.m3u8
 #EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD",De Pelicula Latin America (1080p)
-http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
-#EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD",De Pelicula Latin America (1080p)
 http://38.19.41.46:8081/DEPELICULA/index.m3u8
 #EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD",De Pelicula Latin America (720p)
 http://181.224.200.5:2277/play/a0d1/index.m3u8
 #EXTINF:-1 tvg-id="DistritoComedia.mx@SD",Distrito Comedia (1080p)
-http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
-#EXTINF:-1 tvg-id="DistritoComedia.mx@SD",Distrito Comedia (1080p)
 http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8
+#EXTINF:-1 tvg-id="EclipseTV.mx@SD",Eclipse TV (720p)
+https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8
 #EXTINF:-1 tvg-id="ElChavoTV.mx@HD",El Chavo TV (720p)
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 #EXTINF:-1 tvg-id="ExpresaTV.mx@SD",Expresa TV (720p)
@@ -3817,8 +3741,6 @@ https://5ca9af4645e15.streamlock.net/teleradio/smil:teleradio.smil/playlist.m3u8
 http://181.78.106.127:5000/play/a009/index.m3u8
 #EXTINF:-1 tvg-id="GikTVMX.mx@SD",GikTVMX (720p)
 https://pistream.ddns.net/hls/stream.m3u8
-#EXTINF:-1 tvg-id="Golden.mx@Panregional",Golden (1080p)
-http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
 #EXTINF:-1 tvg-id="Golden.mx@Panregional",Golden (1080p)
 http://168.196.127.137:6001/play/a06y/index.m3u8
 #EXTINF:-1 tvg-id="Golden.mx@Panregional",Golden (1080p)
@@ -3907,8 +3829,6 @@ https://webprod.sipse.com.mx:8080/show/tvcun.m3u8
 https://s5.mexside.net:1936/enlinea/enlinea/playlist.m3u8
 #EXTINF:-1 tvg-id="XHZHZTDT.mx@SD",SIZART Canal 24 (XHZHZ-TDT) (720p)
 https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8
-#EXTINF:-1 tvg-id="TeleUV.mx@SD",Tele UV [Not 24/7]
-https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleYucatan.mx@SD",Tele Yucatan (1080p) [Geo-blocked]
 https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleFormula.mx@SD",TeleFórmula (720p)
@@ -3925,8 +3845,6 @@ https://player.tvstream.mx/livestream/teleplay/livesd/playlist.m3u8
 http://138.121.15.230:9002/TELENOVELAS/index.m3u8
 #EXTINF:-1 tvg-id="TlnovelasLatinAmerica.mx@SD",Tlnovelas Latin America (720p)
 http://181.78.211.244:8005/play/a09n
-#EXTINF:-1 tvg-id="TlnovelasMexico.mx@SD",Tlnovelas Mexico (1080p)
-http://167.249.23.102:8000/play/a0g8/index.m3u8
 #EXTINF:-1 tvg-id="TRCTV.mx@SD",TRC Televisión (720p)
 https://5fe2654d6127d.streamlock.net/trc/videotrc/playlist.m3u8
 #EXTINF:-1 tvg-id="TuristikTV.mx@SD",Turistik TV (720p)
@@ -4114,8 +4032,6 @@ https://jmp2.uk/plu-5f230e416b68ff00075b0139.m3u8
 https://jmp2.uk/plu-5f610042272f68000867685b.m3u8
 #EXTINF:-1 tvg-id="",Monstruos de Rio (720p)
 https://jmp2.uk/plu-66a92375cd0d31000847b219.m3u8
-#EXTINF:-1 tvg-id="Motorvision.de@SD",Motorvision TV
-https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8
 #EXTINF:-1 tvg-id="MrBeanAnimated.uk@English",Mr. Bean Animated
 https://jmp2.uk/plu-69fca9f9b9c0f0d444f631ca.m3u8
 #EXTINF:-1 tvg-id="MTVBiggestPop.us@LatAm",MTV Biggest Pop (1080p)
@@ -4343,8 +4259,6 @@ https://jmp2.uk/plu-66b3af1c3a4ad200081c7d03.m3u8
 http://cls.alcarria.tv/live/alcarriatv-livestream.m3u8
 #EXTINF:-1 tvg-name="Canal Once" tvg-logo="https://graph.facebook.com/CANALONCETV/picture?width=200&height=200" tvg-id="CanalOnce.mx" tvg-chno="10" tvg-country="MX" group-title="Mexico",Canal Once
 https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
-#EXTINF:-1 tvg-name="Quiero TV" tvg-logo="https://graph.facebook.com/quierotvGDL/picture?width=200&height=200" tvg-id="QuieroTV.mx" tvg-chno="11" tvg-country="MX" group-title="Mexico",Quiero TV
-https://stream.ontvmx.com/ontv/ghxTYEQmKkB2UJyVuW/playlist.m3u8
 #EXTINF:-1 tvg-name="México Travel TV" tvg-logo="https://graph.facebook.com/MexicoTravelChannelTV/picture?width=200&height=200" tvg-id="MexicoTravelTV.mx" tvg-chno="12" tvg-country="MX" group-title="Mexico",México Travel TV
 https://5ca9af4645e15.streamlock.net/mexicotravel/videomexicotravel/playlist.m3u8
 
@@ -4654,10 +4568,10 @@ https://kuer.streamguys1.com/high_icy
 https://kera-ice.streamguys1.com/wrrlive-aac
 #EXTINF:-1,KOCI
 http://s9.viastreaming.net:9600/;
+#EXTINF:-1,WMGI
+http://17813.live.streamtheworld.com/WMGIFMAAC_SC
 #EXTINF:-1,SoCC
 http://s4.radio.co/sf02d4cfa1/listen
-#EXTINF:-1,Ministerio Exodus Radio
-https://stream.radio.co/s58fd4f18b/listen
 #EXTINF:-1,W258AY Sports Talk 99.5
 https://stream.revma.ihrhls.com/zc7117
 #EXTINF:-1,WZZR Real Radio 94.3
@@ -4886,6 +4800,8 @@ https://stream.kfcf.org:8443/128
 https://113fm-atunwadigital.streamguys1.com/1010
 #EXTINF:-1,Prime Tyme Radio
 https://ed.podomatic.net/e/primetymeradio.podomatic.com/2015-05-04T10_59_44-07_00.mp3
+#EXTINF:-1,KSAC Money 105.5
+https://18543.live.streamtheworld.com/KSACAMAAC.aac
 #EXTINF:-1,WNOE
 https://stream.revma.ihrhls.com/zc1045
 #EXTINF:-1,WKAR RRS
@@ -5018,8 +4934,6 @@ https://stream.revma.ihrhls.com/zc1509
 https://stream.revma.ihrhls.com/zc2485
 #EXTINF:-1,JammerStream Jammer.Direct
 https://das-edge93-live365-dal05.cdnstream.com/a86289
-#EXTINF:-1,Sensimedia.net - HipHop
-https://sensihiphop.radioca.st/stream
 #EXTINF:-1,KGBI-FM
 https://nwmedia-kgbi.streamguys1.com/kgbi-mp3
 #EXTINF:-1,Department Store Christmas
@@ -5150,6 +5064,8 @@ https://s31.myradiostream.com:18942/
 https://das-edge93-live365-dal05.cdnstream.com/a55093
 #EXTINF:-1,Oye Que Sabor Radio
 http://usa2.fastcast4u.com:3844/
+#EXTINF:-1,WDEZ
+https://18493.live.streamtheworld.com/WDEZFMAAC.aac
 #EXTINF:-1,KXTZ 95.3 The Beach
 https://gigifm.media.streamtheworld.com/Dimes.mp3
 #EXTINF:-1,BestNetRadio - Warm and Soft Hits
@@ -5162,6 +5078,8 @@ https://streamer.radio.co/sa31b2a650/listen
 http://sl-2396.cdnstream.com/1465_128
 #EXTINF:-1,KWMU 1 KMST St Louis Public Radio
 https://kwmu1-ice.streamguys1.com/kwmu1
+#EXTINF:-1,WRKF
+http://18313.live.streamtheworld.com/WRKFFM_ADP_SC
 #EXTINF:-1,WPJF Radio Vida 1260 AM
 https://edge.mixlr.com/channel/kakgg
 #EXTINF:-1,Whisperings Solo Piano Radio
@@ -5176,6 +5094,8 @@ https://waterloo.streamguys1.com/klbj-fm/playlist.m3u8
 https://113fm-atunwadigital.streamguys1.com/1011
 #EXTINF:-1,Oasis Radio Network
 https://oasis.streamguys1.com/live-mp3
+#EXTINF:-1,Radyo Levanjil
+http://radio.hostservant.com:8012/
 #EXTINF:-1,LA GUARIDA FM
 http://stream.hdserver.biz:9360/
 #EXTINF:-1,KKNU New Country 93
@@ -5372,6 +5292,8 @@ http://tropical100.net:7996/
 http://emg.streamguys1.com/lift-website
 #EXTINF:-1,113FM The Eagle
 https://113fm-atunwadigital.streamguys1.com/1063
+#EXTINF:-1,KNBR
+https://18533.live.streamtheworld.com/KNBRAMAAC.aac
 #EXTINF:-1,WKGB-FM
 https://stream.revma.ihrhls.com/zc1449
 #EXTINF:-1,K99.1FM
@@ -5394,8 +5316,6 @@ http://ice2.somafm.com/xmasinfrisko-128-mp3
 http://113fm-edge1.cdnstream.com/1747_128
 #EXTINF:-1,LBS Radio Network
 http://www.ophanim.net:9730/stream
-#EXTINF:-1,33hf Stereo Digital
-https://33hfstereo-zikoxweb.radioca.st/
 #EXTINF:-1,WCOL FM
 https://stream.revma.ihrhls.com/zc1757
 #EXTINF:-1,OCABS
@@ -5546,8 +5466,6 @@ https://stream.revma.ihrhls.com/zc2825
 https://stream.revma.ihrhls.com/zc2033
 #EXTINF:-1,KDJE 100.3 The Edge
 https://stream.revma.ihrhls.com/zc89
-#EXTINF:-1,KNEA 95.3 The Ticket
-http://hemnos.cdnstream.com/1417_64
 #EXTINF:-1,WMEQ Rock 92.1
 https://stream.revma.ihrhls.com/zc2645
 #EXTINF:-1,Queercraft Radio
@@ -5620,6 +5538,8 @@ https://woodward-radio.streamb.live/SB00051
 http://ice2.somafm.com/thistle-128-mp3
 #EXTINF:-1,WESA
 https://ais-sa3.cdnstream1.com/2556_128.mp3
+#EXTINF:-1,Radio Maranatha Vallejo
+http://s20.myradiostream.com:7948/
 #EXTINF:-1,SomaFM - Covers
 http://ice4.somafm.com/covers-128-mp3
 #EXTINF:-1,WYDS The Party
@@ -5836,6 +5756,8 @@ https://stream.revma.ihrhls.com/zc2637
 https://stream.revma.ihrhls.com/zc53
 #EXTINF:-1,113fm Watercolors
 https://113fm-atunwadigital.streamguys1.com/1067
+#EXTINF:-1,KMVQ 99.7 Now FM
+https://16603.live.streamtheworld.com/KMVQFMAAC.aac
 #EXTINF:-1,HotTejano.com
 http://hemnos.cdnstream.com/1113_48
 #EXTINF:-1,Best Net Radio - Christmas Country
@@ -5878,8 +5800,6 @@ https://dbc.streamguys1.com/wkrr-fm.aac
 https://streaming.wkar.msu.edu/wkar-fm-mp3
 #EXTINF:-1,KSOP Z104
 https://stream-01.aiir.com/wjfesic70c6uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3amZlc2ljNzBjNnV2IiwiaG9zdCI6InN0cmVhbS0wMS5haWlyLmNvbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiaGRpNk9Da3ZSRWFGVE9hY1BWSFJWQSIsImlhdCI6MTc5MjIzNDA4NywiZXhwIjoxNzkyMjM0MTQ3fQ.BqmHCwlt_oOze4w0cLnorOGPToYB0fKJfch2on3uLYA
-#EXTINF:-1,Sensimedia - Dancehall
-https://sensidancehall.radioca.st/stream
 #EXTINF:-1,113fm Route 66
 https://113fm-atunwadigital.streamguys1.com/1058
 #EXTINF:-1,WNUA FM Big 95.5
@@ -6090,8 +6010,6 @@ https://stream.revma.ihrhls.com/zc1333
 https://hfc.streamguys1.com/wlof
 #EXTINF:-1,Radio Vida Texas
 http://shout2.brnstream.com:8006/
-#EXTINF:-1,Sensimedia - Dubstep & Bass
-https://sensibass.radioca.st/stream
 #EXTINF:-1,KHCC Radio Kansas
 https://audio-edge-qse4n.yyz.g.radiomast.io/5567306a-66f6-4d8f-a399-520e2936e3a0
 #EXTINF:-1,WOLT Alt 1033
@@ -6172,8 +6090,6 @@ https://stream.revma.ihrhls.com/zc6639
 https://peridot.streamguys1.com:5490/live
 #EXTINF:-1,KLVI News Talk 560
 https://stream.revma.ihrhls.com/zc2197
-#EXTINF:-1,Boss Boss Radio 1
-http://ais-edge89-dal02.cdnstream.com/b26873_128mp3
 #EXTINF:-1,Best Net Radio - 80s Galore
 http://bigrradio.cdnstream1.com/5144_128
 #EXTINF:-1,KTXT The Dove
@@ -6280,6 +6196,8 @@ http://144.217.158.59:5012/stream
 https://stream.revma.ihrhls.com/zc2946
 #EXTINF:-1,KDWB
 https://stream.revma.ihrhls.com/zc1201
+#EXTINF:-1,WZOC Z94.3
+https://18303.live.streamtheworld.com/WZOCFMAAC.aac
 #EXTINF:-1,WQBZ Q106.3
 https://stream.revma.ihrhls.com/zc3268
 #EXTINF:-1,SomaFM - PopTron
@@ -6416,6 +6334,8 @@ https://stream.revma.ihrhls.com/zc2823
 https://stream.revma.ihrhls.com/zc237
 #EXTINF:-1,KKLI Sunny 106.3 FM
 https://stream.revma.ihrhls.com/zc357/hls.m3u8
+#EXTINF:-1,KDFC Classical
+https://16603.live.streamtheworld.com/KUSCAAC96.aac
 #EXTINF:-1,WRFG
 https://s2.radio.co/s2133c4bad/listen
 #EXTINF:-1,That 70s Channel 2
@@ -6588,6 +6508,8 @@ http://bigrradio.cdnstream1.com/5107_128
 https://14093.live.streamtheworld.com/KRNBFMAAC.aac
 #EXTINF:-1,KFIV Power Talk 1360
 https://stream.revma.ihrhls.com/zc2914
+#EXTINF:-1,KRMW 949 Radio Jon Deek
+https://18253.live.streamtheworld.com/KRMWFMAAC.aac
 #EXTINF:-1,Wolves Den Radio
 https://listen.radioking.com/radio/209827/stream/252796
 #EXTINF:-1,KGLT FM
@@ -6650,6 +6572,8 @@ https://stream.revma.ihrhls.com/zc2141
 https://ais-sa1.streamon.fm/7849_128k.aac
 #EXTINF:-1,WRBV V101.7
 https://stream.revma.ihrhls.com/zc3260
+#EXTINF:-1,WLYD 93.5 The Lloyd
+http://18493.live.streamtheworld.com:3690/WLYDFMAAC_SC
 #EXTINF:-1,KQSN 103.1 The Wave
 https://ais-sa3.cdnstream1.com/2284_96.aac
 #EXTINF:-1,Kickin Country
@@ -6824,6 +6748,8 @@ https://stream.revma.ihrhls.com/zc1825
 http://stream2.cprnetwork.org:8000/cpr2_aac
 #EXTINF:-1,La Mexicana Radio
 http://www.ophanim.net:7220/stream
+#EXTINF:-1,KUOW-FM
+https://17853.live.streamtheworld.com/KUOWFM_AAC.aac
 #EXTINF:-1,WDAR Sunny 105.5
 https://stream.revma.ihrhls.com/zc6854
 #EXTINF:-1,WXBB 94.7 Bob FM
@@ -6854,8 +6780,6 @@ https://das-edge93-live365-dal05.cdnstream.com/a31383
 http://ice2.somafm.com/cliqhop-128-mp3
 #EXTINF:-1,KRTR Krater 96 FM
 https://n08-us.rcs.revma.com/zu499mw1t7uvv
-#EXTINF:-1,Gorean Whip Radio
-https://goreanwhip.radioca.st/
 #EXTINF:-1,KMRY FM
 https://stream-01.surfernetwork.com/irhzfzzwrw4tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJpcmh6Znp6d3J3NHR2IiwiaG9zdCI6InN0cmVhbS0wMS5zdXJmZXJuZXR3b3JrLmNvbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoibnQweDZBMS1UZnFpaXVYLU44anNkUSIsImlhdCI6MTc5MjIzNDM3NSwiZXhwIjoxNzkyMjM0NDM1fQ.8Ww2tq9wND-ghc8mlJClmmvtL8ySB3pb2bOBD6eH8o0
 #EXTINF:-1,WIBB FM
@@ -7140,8 +7064,6 @@ https://stream.revma.ihrhls.com/zc2613
 http://stream2.servercristianonetwork.com:8040/
 #EXTINF:-1,WNCD 93.3 The Wolf
 https://stream.revma.ihrhls.com/zc2764
-#EXTINF:-1,Family Radio Dallas
-http://whmsonic.playerfullhd.com:8170/
 #EXTINF:-1,WLAN FM97
 https://stream.revma.ihrhls.com/zc2776
 #EXTINF:-1,Black Gospel Radio
@@ -7454,8 +7376,6 @@ https://cromwell-ice.streamguys1.com/WYDSH4
 http://kiqiradio.serverroom.us:8260/
 #EXTINF:-1,KEFI FM
 https://stream.radio.co/se0c52c265/listen
-#EXTINF:-1,OTRNow Radio
-https://starcrea.radioca.st/stream
 #EXTINF:-1,AceRadio - The Mix Channel
 http://bigrradio.cdnstream1.com/5122_128
 #EXTINF:-1,KHFI 96.7 KISS FM
@@ -7619,8 +7539,6 @@ http://144.217.77.176:8000/stream/1/
 http://94.23.159.187:9958/
 #EXTINF:-1,BFBS (Aldershot)
 https://direct.sharp-stream.com/ssvcbfbs13.mp3
-#EXTINF:-1,Bishop FM (Durham)
-https://bishop.radioca.st/stream/1/
 #EXTINF:-1,TruckSimFM
 http://radio.trucksim.fm:8000/stream/1/
 #EXTINF:-1,RadioSEGA
@@ -7663,8 +7581,6 @@ https://s29.myradiostream.com:16012/stream/1/
 https://s21.myradiostream.com:10716/
 #EXTINF:-1,Heart Dance
 https://media-ice.musicradio.com/HeartDanceMP3
-#EXTINF:-1,NCB Radio
-https://15113.live.streamtheworld.com/SAM04AAC90_SC
 #EXTINF:-1,Radio Marmalade
 http://198.100.145.185:8599/stream/1/
 #EXTINF:-1,White Cliffs Radio
@@ -7741,8 +7657,6 @@ https://radio.canstream.co.uk:8117/live.mp3
 https://radio.canstream.co.uk:9067/live.mp3
 #EXTINF:-1,Radio Aleluya
 https://radio.aleluya.cloud/radio/8000/stream
-#EXTINF:-1,The Online Station
-https://themaverick1949.radioca.st/stream/1/
 #EXTINF:-1,Fcm Radio
 https://streaming.galaxywebsolutions.com:9062/stream
 #EXTINF:-1,Capital (Teesside)
@@ -7773,8 +7687,6 @@ http://mp3streaming.planetwideradio.com:8000/glamorg
 http://radio.canstream.co.uk:8051/live.mp3
 #EXTINF:-1,Classic Hits Forest Gold
 https://c2.prostream365.com:8000/live
-#EXTINF:-1,Radio Sunderland for Hospitals
-https://rsfh.radioca.st/stream/1/
 #EXTINF:-1,Monday Revolution
 https://s3.radio.co/sb3788e521/listen
 #EXTINF:-1,Strange Fruit Radio
@@ -7811,8 +7723,6 @@ https://media-ice.musicradio.com/HeartSouthWalesMP3
 https://media-ice.musicradio.com/HeartDorsetMP3
 #EXTINF:-1,FRED Film Radio Ch23 Czech
 http://stream.fred.fm:8026/stream/1/
-#EXTINF:-1,WKD FM
-https://wkdfm2016.radioca.st/stream/1/
 #EXTINF:-1,Radio Northwich
 https://stream.radio.co/s98163f694/listen
 #EXTINF:-1,UK Health Radio
@@ -7823,8 +7733,6 @@ https://direct.sharp-stream.com/blackcountryradio.mp3
 https://media-ice.musicradio.com/CapitalXTRALondonMP3
 #EXTINF:-1,Fun Radio DAB (Bristol)
 https://listen-funkids.sharp-stream.com/funkids.mp3
-#EXTINF:-1,NS Live Spiritual Radio
-https://alwynsemp.radioca.st/stream/1/
 #EXTINF:-1,Capital (Glasgow)
 https://media-ice.musicradio.com/CapitalGlasgowMP3
 #EXTINF:-1,RNB and Hip Hop Radio
@@ -7835,8 +7743,6 @@ https://music-station.live/radio/8000/radio.mp3?1601041247
 http://108.163.245.230:9016/stream/1/
 #EXTINF:-1,House Music Radio
 http://uk4-vn.mixstream.net:8128/stream/1/
-#EXTINF:-1,ECA Radio
-https://ecaradio.radioca.st/stream/1/
 #EXTINF:-1,VDubRadio
 https://s2.radio.co/s6fb3318ac/listen
 #EXTINF:-1,Hit Music Network 90's
@@ -7887,8 +7793,6 @@ https://media-ice.musicradio.com/SmoothBristolMP3
 http://streaming.broadcastradio.com:8330/flklnd
 #EXTINF:-1,Capital FM (North Oxfordshire)
 https://media-ice.musicradio.com/CapitalNorthOxfordshireMP3
-#EXTINF:-1,MKFM
-https://mkfmradioplayer2.radioca.st/stream/1/
 #EXTINF:-1,Heart South Hams FM (Kingsbridge)
 https://media-ice.musicradio.com/HeartSouthHamsMP3
 #EXTINF:-1,Mid-Downs Hospital Radio
@@ -7927,6 +7831,8 @@ https://streams.radio.co/s4ee0c1592/listen
 https://streams.radio.co/seac1a836f/listen
 #EXTINF:-1,talkRADIO
 https://talk.live.stream.broadcasting.news/stream
+#EXTINF:-1,www.radiobanglanet.com
+https://18303.live.streamtheworld.com/SP_R3563475_SC
 #EXTINF:-1,Boogaloo Radio
 https://streams.radio.co/sb88c742f0/listen
 #EXTINF:-1,PCP RADIO
@@ -7947,8 +7853,6 @@ https://stream.cor.insanityradio.com/insanity320.mp3
 https://live.upbeat.pw/
 #EXTINF:-1,Smooth (Plymouth)
 https://media-ice.musicradio.com/SmoothPlymouthMP3
-#EXTINF:-1,Awesome Metal Bands
-https://anondani.radioca.st/stream/1/
 #EXTINF:-1,Naspa Radio
 https://stream-177.surfernetwork.com/0039nr1s55vtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwMDM5bnIxczU1dnR2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InRxck1LczlZU19tX2ZLSVZuN2RvbGciLCJpYXQiOjE3OTIyMzIyNTYsImV4cCI6MTc5MjIzMjMxNn0.DCFfNpEjY0aJKg_jbAsz1MF7mDI4EziQVKGs10i-BPQ
 #EXTINF:-1,Radio Capital FM (Nottingham)
@@ -7957,8 +7861,6 @@ https://media-ice.musicradio.com/CapitalNottinghamshireMP3
 https://listen-original.sharp-stream.com/original106.mp3
 #EXTINF:-1,Get Ready to Rock! Radio
 https://streamer.radio.co/s24ae1285c/listen
-#EXTINF:-1,Radio Northumberland
-https://northumberland.radioca.st/stream/1/
 #EXTINF:-1,Radio Pendimi
 http://radio-pendimi.com:8014/stream/1/
 #EXTINF:-1,Windrush Radio
@@ -7969,8 +7871,6 @@ https://streaming.positivity.radio/pr/posigold/icecast.audio
 http://radio.canstream.co.uk:8022/live.mp3
 #EXTINF:-1,Buzzislam
 http://139.59.200.203:8000/stream/1/
-#EXTINF:-1,Crackersradio
-https://crackersfresh.radioca.st/stream/1/
 #EXTINF:-1,Radio Hillingdon
 http://streaming.broadcastradio.com:10040/hrhillingdonmp3
 #EXTINF:-1,Fubar Radio
@@ -8027,10 +7927,6 @@ http://broadcast1.streammachine.co.uk:8002/live
 https://s2.citrus3.com:8098/stream
 #EXTINF:-1,Switch Radio (Birmingham)
 https://listen.switchradio.co.uk/switchradio_low
-#EXTINF:-1,Radio Phoenix (Brentwood)
-https://phoenixfm.radioca.st/stream/1/
-#EXTINF:-1,Different Drumz DnB Radio
-https://differentdrumz.radioca.st/stream/1/
 #EXTINF:-1,Heart West Midlands FM (Birmingham)
 https://media-ice.musicradio.com/HeartWestMidsMP3
 #EXTINF:-1,Box Office Radio
@@ -8039,8 +7935,6 @@ https://s2.citrus3.com:8400/stream
 http://51.89.148.171:8022/stream/1/
 #EXTINF:-1,Heart (Harlow)
 https://media-ice.musicradio.com/HeartHarlowMP3
-#EXTINF:-1,Nonstop Casiopea
-https://nonstopcasiopea.radioca.st/stream/1/
 #EXTINF:-1,The Soul of London Radio
 http://tsogradio.out.airtime.pro:8000/tsogradio_a
 #EXTINF:-1,Radio Emigrantes em uk
@@ -8063,14 +7957,10 @@ http://fr1.1mix.co.uk:8060/stream/6/
 http://pointblankradio.co.uk:9002/stream
 #EXTINF:-1,Lisburn's 98FM
 http://radio.canstream.co.uk:8050/live.mp3
-#EXTINF:-1,SSRadio Deep and Soulful
-https://ssradiol.radioca.st/stream/1/
 #EXTINF:-1,Wave Radio
 https://s8.myradiostream.com:10352/stream/1/
 #EXTINF:-1,Dar Radio
 https://s12.myradiostream.com:3946/
-#EXTINF:-1,Discover Trance
-http://uk01.discovertrance.com:9216/stream/1/
 #EXTINF:-1,CRMK
 https://stream.radio.co/sdfcc41b7a/listen
 #EXTINF:-1,Capital FM Leicestershire (Leicester)
@@ -8087,8 +7977,6 @@ https://media-ice.musicradio.com/HeartEastDevonMP3
 https://media-ice.musicradio.com/Heart90sMP3
 #EXTINF:-1,Heart (North Lancashire and Cumbria)
 https://media-ice.musicradio.com/HeartNorthLancsCumbriaMP3
-#EXTINF:-1,Unitydottcom
-https://unitydottcom.radioca.st/stream/1/
 #EXTINF:-1,Heart Hampshire and West Sussex FM (Southampton)
 https://media-ice.musicradio.com/HeartHampshireMP3
 #EXTINF:-1,K107
@@ -8109,8 +7997,6 @@ https://radio.canstream.co.uk:8083/live.mp3
 https://radio.canstream.co.uk:8065/live.mp3
 #EXTINF:-1,FRED Film Radio Ch29 Sardu
 http://stream.fred.fm:8122/stream/1/
-#EXTINF:-1,Radio Wey FM (Surrey)
-https://streaming.techiserver.com:8000/radiowey48
 #EXTINF:-1,Sunshine Radio (Shropshire)
 http://icecast.easystream.co.uk:8000/sunshine855
 #EXTINF:-1,121Radio
@@ -8137,10 +8023,10 @@ https://listen.radioking.com/radio/34544/stream/70739
 https://stream-179.surfernetwork.com/g9pfcxncd4duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJnOXBmY3huY2Q0ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IllLcmJHb2RkVDhXcDN1TTAxWU50WEEiLCJpYXQiOjE3OTIyMzMxMDAsImV4cCI6MTc5MjIzMzE2MH0.1YWCAgbCGXkRxE4s4iNiUn3l-NrRojUz_QuyS39JDPI
 #EXTINF:-1,UK Talk Radio
 http://ny.mysonicserver.com:8050/stream/1/
+#EXTINF:-1,McIntyre In The Morning
+https://16603.live.streamtheworld.com/KABCAM_SC
 #EXTINF:-1,Shangrla Radio
 http://stream18.shoutcastsolutions.com:8324/stream/1/
-#EXTINF:-1,Optical Radio
-https://24293.live.streamtheworld.com/SAM06AAC296_SC
 #EXTINF:-1,Smooth (Sussex)
 https://media-ice.musicradio.com/SmoothSussexMP3
 #EXTINF:-1,Box Uk at DanceRadioUk
@@ -8158,8 +8044,6 @@ http://radio.kahoku.net:8000/
 http://animefm.stream.laut.fm/animefm?t302=2026-10-26_17-23-57&uuid=00cf3487-bcaf-f025-a674-6808313de52a
 #EXTINF:-1,Anison动漫音乐台
 http://pool.anison.fm:9000/AniSonFM(320)?
-#EXTINF:-1,Free FM
-https://rocafmadrid.radioca.st/
 #EXTINF:-1,J-Club Powerplay HipHop
 https://kathy.torontocast.com:3350/
 #EXTINF:-1,J-Pop Powerplay (Asia DREAM Radio)
@@ -8186,8 +8070,6 @@ https://listen.moe/opus
 https://listen.moe/stream
 #EXTINF:-1,Ottava
 http://ottava2.out.airtime.pro:8000/ottava2_a
-#EXTINF:-1,Radio Doki
-https://kuronegai.radioca.st/stream
 #EXTINF:-1,Radio Mast Japanese
 https://audio-edge-vqwx4.yyz.g.radiomast.io/a622d414-52a6-4426-b3b8-ed2a4dbb704b
 #EXTINF:-1,SBS PopAsia
@@ -8218,14 +8100,10 @@ http://uk5.internet-radio.com:8306/;
 https://kathy.torontocast.com:2880/1.mp3
 #EXTINF:-1,92.3 The Fox
 https://19273.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
-#EXTINF:-1,J-pop Project Radio
-https://24293.live.streamtheworld.com/SAM10AAC139.mp3?dist=onlineradiobox
 #EXTINF:-1,J1 HD
 https://maggie.torontocast.com:2000/stream/J1HD
 #EXTINF:-1,TJS Japanese Radio Station
 http://s8.citrus3.com:8200/stream
-#EXTINF:-1,Kaidenpa567
-https://s2.free-shoutcast.com/stream/18016
 #EXTINF:-1,TJS 音楽チャンネル
 http://198.245.60.88:8076/stream
 #EXTINF:-1,Future Groove FM
@@ -8244,8 +8122,6 @@ http://streaming.radio.co/s8267e5edc/listen
 http://streamer.radio.co/s5d7f2937d/listen
 #EXTINF:-1,FM-UU
 http://fmuu.jp/simul/fmuu_simul_stop.mp3
-#EXTINF:-1,Radio-Anime
-https://radioanime.radioca.st/stream/
 #EXTINF:-1,Ashiya Radio〜アシヤ・ラヂヲ〜
 http://s3.radio.co/sc8d895604/listen
 #EXTINF:-1,RadiCro
@@ -8328,14 +8204,14 @@ http://shonanbeachfm.out.airtime.pro:8000/shonanbeachfm_c
 http://jenny.torontocast.com:8066/stream.nsv
 #EXTINF:-1,AFN Tokyo Eagle 810
 http://13743.live.streamtheworld.com/AFNP_TKO.mp3
+#EXTINF:-1,AFN Okinawa-Surf 648
+http://18233.live.streamtheworld.com/AFNP_OKN.mp3
 #EXTINF:-1,FM Otaru FM - 76.3 ( FMおたる )
 https://fmotaru.jp/wp-content/uploads/fmotaru-simulradio.mp3
 #EXTINF:-1,Freebird Radio All Country-Rock
 http://freebird.ddns.net:8000/
 #EXTINF:-1,AFN Iwakuni
 http://14943.live.streamtheworld.com/AFNP_IWAAAC.aac
-#EXTINF:-1,Free Fm
-https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,Moon Mission radio
 http://uk5.internet-radio.com:8306/stream.nsv
 #EXTINF:-1,JapaneseMusicID radio
@@ -8416,10 +8292,6 @@ https://kathy.torontocast.com:2880/;?type=http&nocache=1606748882
 https://kathy.torontocast.com:3340/;
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/jp-moon-mission-logo.jpg",Radio Moon Mission
 http://uk5.internet-radio.com:8306/;stream.nsv
-#EXTINF:-1 tv-logo="https://im1.lixty.com/images/jp-free-fm-rock-logo.jpg",Radio Free FM Rock
-https://freefmrock.radioca.st/stream
-#EXTINF:-1 tv-logo="https://im1.lixty.com/images/jp-free-fm-0-1-logo.jpg",Radio Free Fm
-https://rocafmadrid.radioca.st/;
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/jp-j1-hits-logo.jpg",Radio J1 HITS
 http://jenny.torontocast.com:8056/;stream.nsv
 #EXTINF:-1,stereo anime
@@ -8476,14 +8348,8 @@ https://listen.radioking.com/radio/552224/stream/611507
 https://stream3.svrdedicado.org/8064/stream
 #EXTINF:-1,Anison.FM
 https://pool.anison.fm/AniSonFM(128)
-#EXTINF:-1,Free FM 80s
-https://freefm80.radioca.st/stream?sid=1
-#EXTINF:-1,Free FM Classics
-https://xxdelgado.radioca.st/stream
 #EXTINF:-1,Nei-Di's ACG Music
 http://neidi.homeip.net:8080/;
-#EXTINF:-1,Free FM Gaita Venezuela
-https://gaita.radioca.st/stream
 #EXTINF:-1,Galau Jikan FM - Indonesia
 https://radio.gjfm.my.id/listen/gjfm/siaran
 #EXTINF:-1,Kaizen Live Radio
@@ -8519,6 +8385,8 @@ https://radio35.virtualtronics.com:20040/stream.nsv
 https://stream9.mexiserver.com/8046/stream
 #EXTINF:-1,SBS PopAsia
 https://sbs-ice.streamguys1.com/sbs-popasia
+#EXTINF:-1,92.3 The Fox
+https://16643.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,J-pop Project Radio
 https://15113.live.streamtheworld.com/SAM10AAC139.mp3?dist=onlineradiobox
 #EXTINF:-1,JapaneseMusicID
@@ -8576,6 +8444,8 @@ https://stream-283.surfernetwork.com/8e2a8v35dkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzd
 http://216.251.65.74:8000/
 #EXTINF:-1,Vida Romántica - XHETU
 https://stream-285.surfernetwork.com/621e7h6zfkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2MjFlN2g2emZraHZ2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImNUeVZnT1dlVG9xMFlMT0FuemRFLUEiLCJpYXQiOjE3OTIyNzAzMTQsImV4cCI6MTc5MjI3MDM3NH0.KlVkqMpqrUcf_lf6bYci4X6KzIOIA2a_w6ZxeCW-I6g
+#EXTINF:-1,La Primera 88.9 - XHAJ
+http://18513.live.streamtheworld.com/XHAJFMAAC.aac
 #EXTINF:-1,Studio 105.1 FM - XHIM
 https://stream-282.surfernetwork.com/vdzh5k15dkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2ZHpoNWsxNWRraHZ2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImtobGxEQTIzVGNlV0phaHBObWxJRnciLCJpYXQiOjE3OTIyNzAzMTQsImV4cCI6MTc5MjI3MDM3NH0.t9YYGivUqgP1e8M6EzDFHCogDNAJqqaxaBhzDGrA69E
 #EXTINF:-1,La Mexicana - XEFS
@@ -8584,6 +8454,8 @@ http://5.79.86.14:8116/stream
 https://stream-288.surfernetwork.com/p45k5uz5dkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwNDVrNXV6NWRraHZ2IiwiaG9zdCI6InN0cmVhbS0yODguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InlCTlFnRnZEVEkyR19QNm9iOXRrdWciLCJpYXQiOjE3OTIyNzAzMTQsImV4cCI6MTc5MjI3MDM3NH0.yoqkG_qcUA1CeUR0DIYxbaBhHnpkJX-g23HE4-ODsD4
 #EXTINF:-1,iLike FM 107.3 - XHGTS
 http://216.251.65.78:8000/
+#EXTINF:-1,Los 40 Mexico - XEX-FM
+http://18503.live.streamtheworld.com/LOS40_MEXICO.mp3
 #EXTINF:-1,Radio BI - XEBI
 http://201.159.48.107:2860/
 #EXTINF:-1,Café Romántico Radio
@@ -8604,16 +8476,18 @@ https://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio-aw/61e1e00417181d3a428512
 http://streamingcwsradio30.com:8048/stream/
 #EXTINF:-1,Más Flo - XHRST
 http://vsstreaming.com:8026/stream
-#EXTINF:-1,La Numero Uno - XHLNC
-http://13806.cloudrad.io:9260/live/
 #EXTINF:-1,Super KT - XEKT
 http://198.27.64.106:2124/stream/
 #EXTINF:-1,UVA 90.5 - XHUVA
 http://201.159.48.106:1407/?type=.mp3
 #EXTINF:-1,Que Viva Mexico Radio
 http://panel.retrolandigital.com:8160/listen
+#EXTINF:-1,Beat 100.9 - XHSON
+http://18303.live.streamtheworld.com/XHSONFM.mp3
 #EXTINF:-1,IMER - Reactor 105.7 FM - XHOF
 http://s2.mexside.net:8002/stream/
+#EXTINF:-1,Mix 106.5 CDMX - XHDFM
+https://16613.live.streamtheworld.com/XHDFMFM.mp3
 #EXTINF:-1,Radio Fórmula - Segunda Cadena - XEDF-FM
 http://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/61e1dfd2658baf082814e25d/playlist.m3u8?aid=602140ecd1277a077ef81b34&pid=fnKhPBYYuyiiIcd81hQLlieX3TNFhPdY&sid=Rbjphwh4aqLTpPZ19iokBUMR2VGUUtYd&uid=38mQVEmTRbcEwmigtrljFGsEZP7KX3H4&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1792360887480&ot=zSlYqkyQF8PxRFziGCQZGw&proto=http&pz=us&cP=128000&awCollectionId=602140ecd1277a077ef81b34&aw_0_1st.playerId=website&liveId=61e1dfd2658baf082814e25d&propertyName=website&listenerId=38mQVEmTRbcEwmigtrljFGsEZP7KX3H4
 #EXTINF:-1,IMER - Radio Ciudadana - XEDTL
@@ -8632,6 +8506,8 @@ http://14223.live.streamtheworld.com/XHMMFM.mp3
 http://17553.live.streamtheworld.com/KEBUENA
 #EXTINF:-1,W Radio - XEW-FM
 http://26423.live.streamtheworld.com/W_RADIO.mp3
+#EXTINF:-1,Radio Felicidad - XEFR
+https://16603.live.streamtheworld.com/XEFRAM.mp3
 #EXTINF:-1,IMER - Opus 94.5 FM - XHIMER
 http://s2.mexside.net:8016/stream/
 #EXTINF:-1,Radio RED-AM - XERED
